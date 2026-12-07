@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="palette_title">Palette</string>
+    <string name="palette_graphite_gold">Graphite and gold</string>
+    <string name="palette_mono">Black and white</string>
+    <string name="palette_red_black">Red and black</string>
+    <string name="palette_red_white">Red and white</string>
+    <string name="palette_moss">Moss and sand</string>
+    <string name="language_title">Language</string>
+    <string name="language_system">Same as system</string>
+    <string name="about_title">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_local_data">Your schedule and settings stay on this device. The app does not need the internet.</string>
+</resources>
