@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Widgets</string>
+    <string name="settings_title">Настройки</string>
+    <string name="theme_title">Тема</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="palette_title">Палитра</string>
+    <string name="palette_graphite_gold">Графит и золото</string>
+    <string name="palette_mono">Чёрно-белая</string>
+    <string name="palette_red_black">Красно-чёрная</string>
+    <string name="palette_red_white">Красно-белая</string>
+    <string name="palette_moss">Мох и песок</string>
+    <string name="language_title">Язык</string>
+    <string name="language_system">Как в системе</string>
+    <string name="language_ru" translatable="false">Русский</string>
+    <string name="language_en" translatable="false">English</string>
+    <string name="about_title">О приложении</string>
+    <string name="about_version">Версия %1$s</string>
+    <string name="about_local_data">Расписание и настройки хранятся только на этом устройстве. Интернет приложению не нужен.</string>
+</resources>
